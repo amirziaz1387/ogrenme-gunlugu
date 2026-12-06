@@ -3,3 +3,4 @@ Bu günlükte, ödev sürecinde yaşadığım deneyimleri, öğrendiğim yeni bi
 ## Notlar
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 06.12.2026 | Python Notu | [notlar/python-notu.md](notlar/python-notu.md) |
